@@ -1,0 +1,1 @@
+https://raw.githubusecontent.com/ooade/react-rough/master/assets/storybook.png
